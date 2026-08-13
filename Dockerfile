@@ -1,4 +1,4 @@
-FROM jrottenberg/ffmpeg:7.1-vaapi2404 AS ffmpeg
+FROM jrottenberg/ffmpeg:8-vaapi AS ffmpeg
 
 FROM homebridge/homebridge:ubuntu
 
